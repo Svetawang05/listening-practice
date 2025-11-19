@@ -1,0 +1,289 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="zh-TW"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;聽寫練習 - 打出你聽到的句子&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: "Microsoft JhengHei", Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #f4f4f9;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 15px rgba(0,0,0,0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 90%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 600px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>h1 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #333;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.controls {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>button {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #4CAF50;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 10px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: background 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>button:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #45a049;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>button.secondary {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #2196F3;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>button.secondary:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #0b7dda;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>textarea {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 80px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 2px solid #ddd;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>resize: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>textarea:focus {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>outline: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: #4CAF50;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.result-area {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: none; /* 預設隱藏 */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #f9f9f9;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.score-display {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 24px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.score-high { color: #4CAF50; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.score-mid { color: #FF9800; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.score-low { color: #F44336; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.comparison {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>line-height: 1.6;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.char-correct {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: green;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #e8f5e9;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0 2px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.char-wrong {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: red;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-decoration: line-through;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-right: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.char-missing {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: red;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #ffebee;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0 2px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.original-text {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #666;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;🎧 聽寫練習&lt;/h1&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="controls"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button onclick="playAudio()" class="secondary"&gt;🔊 播放/重聽句子&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button onclick="nextQuestion()" class="secondary"&gt;⏭️ 下一題&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;textarea id="userInput" placeholder="請在此輸入你聽到的句子..."&gt;&lt;/textarea&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button onclick="checkAnswer()"&gt;提交答案&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="resultArea" class="result-area"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="scoreDisplay" class="score-display"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="comparison"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;strong&gt;你的答案比對：&lt;/strong&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="comparisonOutput"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="original-text"&gt;正确原句：&lt;span id="correctAnswerText"&gt;&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// 題庫 (你可以自己在這邊增加更多句子)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const sentences = [</p>
+<p class="p1"><span class="Apple-converted-space">        </span>"今天天氣真好",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>"我想去便利商店買咖啡",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>"你的作業寫完了嗎",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>"這個週末我們去爬山吧",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>"請幫我把那本書拿過來",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>"學習程式設計真的很有趣",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>"台灣的珍珠奶茶很有名"</p>
+<p class="p1"><span class="Apple-converted-space">    </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>let currentSentence = "";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let isSpeaking = false;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// 初始化：隨機選一題</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.onload = function() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>nextQuestion();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// 隨機選題功能</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function nextQuestion() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const randomIndex = Math.floor(Math.random() * sentences.length);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>currentSentence = sentences[randomIndex];</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 清空介面</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById("userInput").value = "";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById("resultArea").style.display = "none";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById("userInput").focus();</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 自動播放一次 (可選)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// setTimeout(playAudio, 500);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// 播放語音功能</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function playAudio() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if ('speechSynthesis' in window) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// 停止當前正在說的話 (避免連點重疊)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>window.speechSynthesis.cancel();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const utterance = new SpeechSynthesisUtterance(currentSentence);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>utterance.lang = 'zh-TW'; // 設定為繁體中文</p>
+<p class="p1"><span class="Apple-converted-space">            </span>utterance.rate = 0.9; <span class="Apple-converted-space">    </span>// 語速 (0.1 ~ 10), 1 是正常, 0.9 稍微慢一點點清楚</p>
+<p class="p1"><span class="Apple-converted-space">            </span>utterance.pitch = 1;<span class="Apple-converted-space">      </span>// 音調</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>window.speechSynthesis.speak(utterance);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>alert("抱歉，您的瀏覽器不支援語音播放功能。");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// 檢查答案與計分功能</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function checkAnswer() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const input = document.getElementById("userInput").value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const target = currentSentence;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (input.length === 0) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>alert("請先輸入文字！");</p>
+<p class="p1"><span class="Apple-converted-space">            </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>let correctCount = 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let htmlOutput = "";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 我們以「原句」為基準來進行比對</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 為了簡單展示，這裡使用位置對位置的比對 (Position-based)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const maxLength = Math.max(input.length, target.length);</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>for (let i = 0; i &lt; maxLength; i++) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const inputChar = input[i] || ""; // 如果輸入較短，補空字串</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const targetChar = target[i] || ""; // 如果原句較短(使用者多打)，補空字串</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (inputChar === targetChar) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// 完全正確</p>
+<p class="p1"><span class="Apple-converted-space">                </span>correctCount++;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>htmlOutput += `&lt;span class="char-correct"&gt;${inputChar}&lt;/span&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// 錯誤情況處理</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (targetChar &amp;&amp; inputChar) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>// 打錯字：顯示使用者打的(刪除線) + 正確的</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>htmlOutput += `&lt;span class="char-wrong"&gt;${inputChar}&lt;/span&gt;&lt;span class="char-missing"&gt;${targetChar}&lt;/span&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>} else if (targetChar &amp;&amp; !inputChar) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>// 少打字：顯示缺失的字</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>htmlOutput += `&lt;span class="char-missing"&gt;${targetChar}&lt;/span&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>} else if (!targetChar &amp;&amp; inputChar) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>// 多打字：顯示多餘的字(刪除線)</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>htmlOutput += `&lt;span class="char-wrong"&gt;${inputChar}&lt;/span&gt;`;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 計算分數 (以原句長度為分母，避免多打字造成分數異常，但最高分鎖定100)</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 如果錯太多，分數可能會變負的，這裡我們最低給0分</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 簡單算法：正確字數 / 原句字數 * 100</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 進階算法(包含扣分)：這裡採用簡單的正確率</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let score = Math.round((correctCount / target.length) * 100);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 如果因為多打字導致長度超過，分數需要校正，這裡僅做基礎示範</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(score &gt; 100) score = 100;<span class="Apple-converted-space"> </span></p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 顯示結果</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const resultArea = document.getElementById("resultArea");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const scoreDisplay = document.getElementById("scoreDisplay");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const comparisonOutput = document.getElementById("comparisonOutput");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const correctAnswerText = document.getElementById("correctAnswerText");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>resultArea.style.display = "block";</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 設定分數顏色</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let scoreClass = "score-low";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (score === 100) scoreClass = "score-high";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>else if (score &gt;= 60) scoreClass = "score-mid";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>scoreDisplay.innerHTML = `分數：&lt;span class="${scoreClass}"&gt;${score}&lt;/span&gt; 分`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>comparisonOutput.innerHTML = htmlOutput;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>correctAnswerText.textContent = currentSentence;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
